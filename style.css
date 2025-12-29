@@ -1,0 +1,137 @@
+:root{
+  --dark-blue:#203663;
+  --light-blue:#89CEE4;
+  --white: #FFFFFF;
+  --black:~0D0F0F;
+  --light-grey:#E6E6E6;
+  --card-grey:#f9f9f9
+
+
+  --bg-primary var(--white);
+  --text-primary: var(--black);
+  --accent-primary: var(--dark-blue);
+  --bg-card: var(--card-grey);
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg-primary: var(--dark-blue);
+    --text-primary: var(--white);
+    --accent-primary: var(--light-blue);
+    --bg-card: #2a4278
+  }
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*Body*/
+body {
+  font-family:'Inter', sans-serif;
+  background-color: var(--light-grey);
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+
+}
+
+.index-page{
+  width: 390px; 
+  background-color: var(--bg-primary);
+  border-radius: 24px;
+  overflow: hidden;
+  color: var(--text-primary);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.header{
+  background-color: var(--accent-primary);
+  padding: 24px 16px;
+  border-bottom-left-radius:24px;
+  border-bottom-right-radius:24px;
+}
+
+.header-content{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+
+.header h1{
+  font-family: 'Fira Sans', sans-serif;
+  font-size: 28px;
+  color: var(--white);
+}
+
+main{
+  padding: 16px; /*mobile margine*/
+
+}
+h2 {
+  font-family:'Inter',sans-serif;
+  font-size:16px;
+  font-weight:600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.category-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:16px;
+
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  color: var(--text-primary);
+  
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08)
+}
+.recommended{
+  margin-top: 32px;
+}
+.recommend-card {
+  background-color: var(--light-blue);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.recommend-card p{
+
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--dark-blue);
+
+}
+
+.bottom-nav{ 
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  padding: 16px 0;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--nav-bg);
+  align-items: center;
+}
+
+.bottom-nav a {
+  text-align: center;
+  text-decoration: none;
+  font-size: 12px;
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif; 
+}
